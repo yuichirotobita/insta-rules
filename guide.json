@@ -1,0 +1,103 @@
+{
+  "checked": "2026-12-31",
+  "summary": "本物に見えるAI画像・動画は、AIラベルがないとおすすめに出なくなりました。ハッシュタグは5個までで、伸ばす鍵は友だちに送りたくなる投稿です。",
+  "tagMax": 5,
+  "er": 7.4,
+  "erLo": 4.5,
+  "erHi": 14.9,
+  "rr": [
+    {
+      "carousel": 8.8,
+      "hi": 5000,
+      "lo": 1000,
+      "photo": 7,
+      "reel": 9.78
+    },
+    {
+      "carousel": 7.4,
+      "hi": 10000,
+      "lo": 5000,
+      "photo": 6.35,
+      "reel": 7.55
+    },
+    {
+      "carousel": 6.4,
+      "hi": 50000,
+      "lo": 10000,
+      "photo": 5.5,
+      "reel": 7.1
+    },
+    {
+      "carousel": 5.85,
+      "hi": 100000,
+      "lo": 50000,
+      "photo": 4.7,
+      "reel": 5.6
+    }
+  ],
+  "bench": "エンゲージメント率の目安はhighviz（企業50アカウント、2026年8月）、リーチ率の平均はSocialinsider（2026年6月、同じフォロワー規模）の数字です。どちらも日本に限った調査ではないので参考値です。",
+  "rules": [
+    {
+      "b": "投稿とリールの上限が30個から5個に減りました。内容に合うものだけに絞ります。",
+      "d": "2025年12月から順次",
+      "t": "ハッシュタグは5個まで",
+      "u": "https://digitalidentity.co.jp/blog/social/instagram/instagram-hashtag-2026-update.html"
+    },
+    {
+      "b": "AIで作った本物そっくりの写真・動画・音声は、ラベルを付けるまでフォロワー以外へのおすすめに出ません。ラベルを付けたこと自体で不利に扱われることはない、とInstagramは説明しています。",
+      "d": "2026年12月2日",
+      "t": "本物に見えるAI画像・動画にはAIラベルが必要",
+      "u": "https://www.buzzincontent.com/news/instagram-will-show-creators-why-a-post-gets-an-ai-label-says-adam-mosseri-12938942"
+    },
+    {
+      "b": "リールに加えて、写真とカルーセルも対象になりました。枠や字幕を足しただけの転載はオリジナルと見なされないので、自分で撮影・制作したものを投稿します。",
+      "d": "2026年4月30日",
+      "t": "転載中心のアカウントはおすすめに出ない",
+      "u": "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram"
+    },
+    {
+      "b": "商品提供などで投稿を依頼する時は、PR表記とInstagramのタイアップ投稿ラベルを付けてもらいます。広告だと分からない投稿は景品表示法違反になることがあり、責任を負うのは依頼した企業側です。",
+      "d": "2023年10月1日",
+      "t": "宣伝の投稿には広告と分かる表示が必要",
+      "u": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/"
+    },
+    {
+      "b": "インプレッションやリールの再生数が、1つの指標にまとまりました。",
+      "d": "",
+      "t": "見られた回数は「閲覧数」に統一",
+      "u": "https://www.comnico.jp/we-love-social/ig-algorithm"
+    }
+  ],
+  "tips": [
+    {
+      "b": "Instagram責任者は、視聴時間・いいね・送信の3つを重要な信号に挙げています。フォロワー以外に届けるには送信が効きます。",
+      "d": "2025年1月、2026年10月の発言",
+      "t": "友だちに送りたくなる内容にする",
+      "u": "https://www.zoomsphere.com/blog/instagram-algorithm-2026-what-actually-gets-reach"
+    },
+    {
+      "b": "Instagram責任者が、カルーセルは1枚の写真より伸びやすい傾向があると説明しています。",
+      "d": "2026年10月23日の発言",
+      "t": "1枚の写真よりカルーセル",
+      "u": "https://www.zoomsphere.com/blog/instagram-algorithm-2026-what-actually-gets-reach"
+    },
+    {
+      "b": "ハッシュタグは検索の助けになりますが、リーチを増やす手段ではありません。商品名や場所を文章に書きます。",
+      "d": "2025年5月の発言",
+      "t": "検索される言葉を本文に入れる",
+      "u": "https://www.zoomsphere.com/blog/instagram-algorithm-2026-what-actually-gets-reach"
+    },
+    {
+      "b": "Instagram責任者は、「リンクはプロフィールから」と書いてもリーチは下がらないと説明しています。",
+      "d": "2026年12月18日の発言",
+      "t": "プロフィールのリンクへ案内してよい",
+      "u": "https://keywordseverywhere.com/news/instagram-algorithm-updates/"
+    },
+    {
+      "b": "日数をそろえると、投稿どうしや月ごとの成績を正しく比べられます。",
+      "d": "このアプリの決まり",
+      "t": "数字は投稿の7日後に記録する",
+      "u": ""
+    }
+  ]
+}
